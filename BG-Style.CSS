@@ -1,0 +1,146 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    background-color: #fdfdfd;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* --- Table Styling --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+    word-wrap: break-word;
+}
+
+thead {
+    background-color: #3498db;
+    color: white;
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f8ff;
+}
+
+tbody tr:hover {
+    background-color: #eaf2f8;
+}
+
+/* --- 5-Column Layout Widths --- */
+th:nth-child(1), td:nth-child(1) { width: 5%; text-align: center; font-weight: bold; }
+th:nth-child(2), td:nth-child(2) { width: 35%; }
+th:nth-child(3), td:nth-child(3) { width: 5%; text-align: center; vertical-align: middle; }
+th:nth-child(4), td:nth-child(4) { width: 50%; }
+th:nth-child(5), td:nth-child(5) { width: 5%; text-align: center; vertical-align: middle; }
+
+/* --- Word Meaning List Styling --- */
+.word-meaning-list {
+    list-style-type: none; 
+    padding-left: 0;
+    margin: 0;
+}
+
+.word-meaning-list li {
+    margin-bottom: 8px; 
+    line-height: 1.5;
+    border-bottom: 1px dashed #eee; 
+    padding-bottom: 4px;
+}
+
+.word-meaning-list li:last-child {
+    border-bottom: none;
+}
+
+/* --- Text Utility Classes --- */
+.speaker-text { font-weight: bold; }
+.sanskrit-text { font-size: 1.1em; color: #8e44ad; }
+.telugu-text { font-size: 1.0em; color: #c0392b; }
+.english-text { font-style: italic; color: #27ae60; }
+
+a.interactive-link {
+    cursor: pointer;
+    color: #2980b9;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+a.interactive-link:hover {
+    text-decoration: underline;
+    color: #1abc9c;
+}
+
+/* --- Pop-up Styles --- */
+.popup {
+    display: none;
+    position: fixed;
+    background-color: white;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 1000;
+    padding: 15px;
+    min-width: 300px;
+}
+
+/* Shared center positioning */
+.audio-popup, .error-popup {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Specific Error Popup Styles */
+.error-popup {
+    border-color: #e74c3c; /* Red border for error */
+    text-align: center;
+}
+
+.error-popup .popup-header h3 {
+    color: #e74c3c;
+}
+
+.tts-popup {
+    top: 20px;
+    left: 50%; 
+    transform: translateX(-50%);
+    max-width: 60%;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.popup-header h3 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.close-btn {
+    cursor: pointer;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #7f8c8d;
+}
+.tts-popup p { margin-top: 0; }
